@@ -1,0 +1,91 @@
+timeStamp,elapsed,label,responseCode,responseMessage,threadName,dataType,success,failureMessage,bytes,sentBytes,grpThreads,allThreads,URL,Latency,IdleTime,Connect
+1796614322931,49,GET Frontend Home,200,OK,Usuarios Lectura 1-1,text,true,,1238,119,1,1,http://atlas-frontend/,43,0,33
+1796614322986,9,GET API Health,200,OK,Usuarios Lectura 1-1,text,true,,297,123,1,1,http://atlas-backend:4000/,9,0,2
+1796614322999,21,GET Contratos Dashboard,200,OK,Usuarios Lectura 1-1,text,true,,382,391,1,1,http://atlas-backend:4000/contratos/dashboard,21,0,0
+1796614323021,8,GET Empresa Usuarios,200,OK,Usuarios Lectura 1-1,text,true,,563,388,1,1,http://atlas-backend:4000/empresa-usuarios,8,0,0
+1796614323030,2,GET Auditoria,200,OK,Usuarios Lectura 1-1,text,true,,267,381,1,1,http://atlas-backend:4000/auditoria,2,0,0
+1796614323032,4018,GET Clientes (latencia 4s),200,OK,Usuarios Lectura 1-1,text,true,,2151,380,1,1,http://atlas-backend:4000/clientes,4018,0,0
+1796614327054,2,GET Frontend Home,200,OK,Usuarios Lectura 1-1,text,true,,1238,119,1,1,http://atlas-frontend/,2,0,0
+1796614327056,2,GET API Health,200,OK,Usuarios Lectura 1-1,text,true,,297,123,1,1,http://atlas-backend:4000/,2,0,0
+1796614327059,5,GET Contratos Dashboard,200,OK,Usuarios Lectura 1-1,text,true,,382,391,1,1,http://atlas-backend:4000/contratos/dashboard,4,0,0
+1796614327065,3,GET Empresa Usuarios,200,OK,Usuarios Lectura 1-1,text,true,,563,388,1,1,http://atlas-backend:4000/empresa-usuarios,3,0,0
+1796614327068,2,GET Auditoria,200,OK,Usuarios Lectura 1-1,text,true,,267,381,1,1,http://atlas-backend:4000/auditoria,2,0,0
+1796614327071,4032,GET Clientes (latencia 4s),200,OK,Usuarios Lectura 1-1,text,true,,2151,380,1,1,http://atlas-backend:4000/clientes,4031,0,0
+1796614331106,6,GET Frontend Home,200,OK,Usuarios Lectura 1-1,text,true,,1238,119,1,1,http://atlas-frontend/,6,0,0
+1796614331113,3,GET API Health,200,OK,Usuarios Lectura 1-1,text,true,,297,123,1,1,http://atlas-backend:4000/,3,0,0
+1796614331116,6,GET Contratos Dashboard,200,OK,Usuarios Lectura 1-1,text,true,,382,391,1,1,http://atlas-backend:4000/contratos/dashboard,6,0,0
+1796614331126,6,GET Empresa Usuarios,200,OK,Usuarios Lectura 1-1,text,true,,563,388,1,1,http://atlas-backend:4000/empresa-usuarios,6,0,0
+1796614331134,9,GET Auditoria,200,OK,Usuarios Lectura 1-1,text,true,,267,381,1,1,http://atlas-backend:4000/auditoria,9,0,0
+1796614331145,4011,GET Clientes (latencia 4s),200,OK,Usuarios Lectura 1-1,text,true,,2151,380,1,1,http://atlas-backend:4000/clientes,4011,0,0
+1796614335158,1,GET Frontend Home,200,OK,Usuarios Lectura 1-1,text,true,,1238,119,1,1,http://atlas-frontend/,1,0,0
+1796614335162,2,GET API Health,200,OK,Usuarios Lectura 1-1,text,true,,297,123,1,1,http://atlas-backend:4000/,2,0,0
+1796614335165,7,GET Contratos Dashboard,200,OK,Usuarios Lectura 1-1,text,true,,382,391,1,1,http://atlas-backend:4000/contratos/dashboard,7,0,0
+1796614335173,2,GET Empresa Usuarios,200,OK,Usuarios Lectura 1-1,text,true,,563,388,1,1,http://atlas-backend:4000/empresa-usuarios,2,0,0
+1796614335176,4,GET Auditoria,200,OK,Usuarios Lectura 1-1,text,true,,267,381,1,1,http://atlas-backend:4000/auditoria,4,0,0
+1796614335181,4019,GET Clientes (latencia 4s),200,OK,Usuarios Lectura 1-1,text,true,,2151,380,1,1,http://atlas-backend:4000/clientes,4019,0,0
+1796614339204,3,GET Frontend Home,200,OK,Usuarios Lectura 1-1,text,true,,1238,119,1,1,http://atlas-frontend/,3,0,0
+1796614339208,4,GET API Health,200,OK,Usuarios Lectura 1-1,text,true,,297,123,1,1,http://atlas-backend:4000/,4,0,0
+1796614339218,7,GET Contratos Dashboard,200,OK,Usuarios Lectura 1-1,text,true,,382,391,1,1,http://atlas-backend:4000/contratos/dashboard,7,0,0
+1796614339227,4,GET Empresa Usuarios,200,OK,Usuarios Lectura 1-1,text,true,,563,388,1,1,http://atlas-backend:4000/empresa-usuarios,4,0,0
+1796614339233,3,GET Auditoria,200,OK,Usuarios Lectura 1-1,text,true,,267,381,1,1,http://atlas-backend:4000/auditoria,3,0,0
+1796614339237,4021,GET Clientes (latencia 4s),200,OK,Usuarios Lectura 1-1,text,true,,2151,380,1,1,http://atlas-backend:4000/clientes,4020,0,0
+1796614343260,2,GET Frontend Home,200,OK,Usuarios Lectura 1-1,text,true,,1238,119,1,1,http://atlas-frontend/,2,0,0
+1796614343262,1,GET API Health,200,OK,Usuarios Lectura 1-1,text,true,,297,123,1,1,http://atlas-backend:4000/,1,0,0
+1796614343264,7,GET Contratos Dashboard,200,OK,Usuarios Lectura 1-1,text,true,,382,391,1,1,http://atlas-backend:4000/contratos/dashboard,6,0,0
+1796614343271,4,GET Empresa Usuarios,200,OK,Usuarios Lectura 1-1,text,true,,563,388,1,1,http://atlas-backend:4000/empresa-usuarios,4,0,0
+1796614343275,4,GET Auditoria,200,OK,Usuarios Lectura 1-1,text,true,,267,381,1,1,http://atlas-backend:4000/auditoria,4,0,0
+1796614343281,4012,GET Clientes (latencia 4s),200,OK,Usuarios Lectura 1-1,text,true,,2151,380,1,1,http://atlas-backend:4000/clientes,4012,0,0
+1796614347295,2,GET Frontend Home,200,OK,Usuarios Lectura 1-1,text,true,,1238,119,1,1,http://atlas-frontend/,2,0,0
+1796614347298,2,GET API Health,200,OK,Usuarios Lectura 1-1,text,true,,297,123,1,1,http://atlas-backend:4000/,2,0,0
+1796614347303,5,GET Contratos Dashboard,200,OK,Usuarios Lectura 1-1,text,true,,382,391,1,1,http://atlas-backend:4000/contratos/dashboard,5,0,0
+1796614347308,4,GET Empresa Usuarios,200,OK,Usuarios Lectura 1-1,text,true,,563,388,1,1,http://atlas-backend:4000/empresa-usuarios,4,0,0
+1796614347313,2,GET Auditoria,200,OK,Usuarios Lectura 1-1,text,true,,267,381,1,1,http://atlas-backend:4000/auditoria,2,0,0
+1796614347316,4012,GET Clientes (latencia 4s),200,OK,Usuarios Lectura 1-1,text,true,,2151,380,1,1,http://atlas-backend:4000/clientes,4012,0,0
+1796614351333,2,GET Frontend Home,200,OK,Usuarios Lectura 1-1,text,true,,1238,119,1,1,http://atlas-frontend/,2,0,0
+1796614351337,5,GET API Health,200,OK,Usuarios Lectura 1-1,text,true,,297,123,1,1,http://atlas-backend:4000/,5,0,0
+1796614351343,6,GET Contratos Dashboard,200,OK,Usuarios Lectura 1-1,text,true,,382,391,1,1,http://atlas-backend:4000/contratos/dashboard,6,0,0
+1796614351350,2,GET Empresa Usuarios,200,OK,Usuarios Lectura 1-1,text,true,,563,388,1,1,http://atlas-backend:4000/empresa-usuarios,2,0,0
+1796614351352,4,GET Auditoria,200,OK,Usuarios Lectura 1-1,text,true,,267,381,1,1,http://atlas-backend:4000/auditoria,3,0,0
+1796614351356,4015,GET Clientes (latencia 4s),200,OK,Usuarios Lectura 1-1,text,true,,2151,380,1,1,http://atlas-backend:4000/clientes,4015,0,0
+1796614355373,3,GET Frontend Home,200,OK,Usuarios Lectura 1-1,text,true,,1238,119,1,1,http://atlas-frontend/,3,0,0
+1796614355376,3,GET API Health,200,OK,Usuarios Lectura 1-1,text,true,,297,123,1,1,http://atlas-backend:4000/,3,0,0
+1796614355382,7,GET Contratos Dashboard,200,OK,Usuarios Lectura 1-1,text,true,,382,391,1,1,http://atlas-backend:4000/contratos/dashboard,7,0,0
+1796614355390,5,GET Empresa Usuarios,200,OK,Usuarios Lectura 1-1,text,true,,563,388,1,1,http://atlas-backend:4000/empresa-usuarios,4,0,0
+1796614355396,5,GET Auditoria,200,OK,Usuarios Lectura 1-1,text,true,,267,381,1,1,http://atlas-backend:4000/auditoria,5,0,0
+1796614355401,4016,GET Clientes (latencia 4s),200,OK,Usuarios Lectura 1-1,text,true,,2151,380,1,1,http://atlas-backend:4000/clientes,4015,0,0
+1796614359419,2,GET Frontend Home,200,OK,Usuarios Lectura 1-1,text,true,,1238,119,1,1,http://atlas-frontend/,2,0,0
+1796614359422,6,GET API Health,200,OK,Usuarios Lectura 1-1,text,true,,297,123,1,1,http://atlas-backend:4000/,5,0,0
+1796614359431,13,GET Contratos Dashboard,200,OK,Usuarios Lectura 1-1,text,true,,382,391,1,1,http://atlas-backend:4000/contratos/dashboard,13,0,0
+1796614359451,5,GET Empresa Usuarios,200,OK,Usuarios Lectura 1-1,text,true,,563,388,1,1,http://atlas-backend:4000/empresa-usuarios,5,0,0
+1796614359456,2,GET Auditoria,200,OK,Usuarios Lectura 1-1,text,true,,267,381,1,1,http://atlas-backend:4000/auditoria,2,0,0
+1796614359459,4015,GET Clientes (latencia 4s),200,OK,Usuarios Lectura 1-1,text,true,,2151,380,1,1,http://atlas-backend:4000/clientes,4014,0,0
+1796614363475,2,GET Frontend Home,200,OK,Usuarios Lectura 1-1,text,true,,1238,119,1,1,http://atlas-frontend/,2,0,0
+1796614363477,2,GET API Health,200,OK,Usuarios Lectura 1-1,text,true,,297,123,1,1,http://atlas-backend:4000/,2,0,0
+1796614363481,6,GET Contratos Dashboard,200,OK,Usuarios Lectura 1-1,text,true,,382,391,1,1,http://atlas-backend:4000/contratos/dashboard,6,0,0
+1796614363490,4,GET Empresa Usuarios,200,OK,Usuarios Lectura 1-1,text,true,,563,388,1,1,http://atlas-backend:4000/empresa-usuarios,3,0,0
+1796614363494,3,GET Auditoria,200,OK,Usuarios Lectura 1-1,text,true,,267,381,1,1,http://atlas-backend:4000/auditoria,3,0,0
+1796614363497,4031,GET Clientes (latencia 4s),200,OK,Usuarios Lectura 1-1,text,true,,2151,380,1,1,http://atlas-backend:4000/clientes,4030,0,0
+1796614367531,4,GET Frontend Home,200,OK,Usuarios Lectura 1-1,text,true,,1238,119,1,1,http://atlas-frontend/,4,0,0
+1796614367535,4,GET API Health,200,OK,Usuarios Lectura 1-1,text,true,,297,123,1,1,http://atlas-backend:4000/,4,0,0
+1796614367540,7,GET Contratos Dashboard,200,OK,Usuarios Lectura 1-1,text,true,,382,391,1,1,http://atlas-backend:4000/contratos/dashboard,7,0,0
+1796614367549,3,GET Empresa Usuarios,200,OK,Usuarios Lectura 1-1,text,true,,563,388,1,1,http://atlas-backend:4000/empresa-usuarios,3,0,0
+1796614367554,3,GET Auditoria,200,OK,Usuarios Lectura 1-1,text,true,,267,381,1,1,http://atlas-backend:4000/auditoria,2,0,0
+1796614367557,4015,GET Clientes (latencia 4s),200,OK,Usuarios Lectura 1-1,text,true,,2151,380,1,1,http://atlas-backend:4000/clientes,4015,0,0
+1796614371576,2,GET Frontend Home,200,OK,Usuarios Lectura 1-1,text,true,,1238,119,1,1,http://atlas-frontend/,1,0,0
+1796614371578,5,GET API Health,200,OK,Usuarios Lectura 1-1,text,true,,297,123,1,1,http://atlas-backend:4000/,4,0,0
+1796614371583,6,GET Contratos Dashboard,200,OK,Usuarios Lectura 1-1,text,true,,382,391,1,1,http://atlas-backend:4000/contratos/dashboard,6,0,0
+1796614371589,5,GET Empresa Usuarios,200,OK,Usuarios Lectura 1-1,text,true,,563,388,1,1,http://atlas-backend:4000/empresa-usuarios,5,0,0
+1796614371599,2,GET Auditoria,200,OK,Usuarios Lectura 1-1,text,true,,267,381,1,1,http://atlas-backend:4000/auditoria,2,0,0
+1796614371602,4023,GET Clientes (latencia 4s),200,OK,Usuarios Lectura 1-1,text,true,,2151,380,1,1,http://atlas-backend:4000/clientes,4023,0,0
+1796614375627,2,GET Frontend Home,200,OK,Usuarios Lectura 1-1,text,true,,1238,119,1,1,http://atlas-frontend/,2,0,0
+1796614375629,2,GET API Health,200,OK,Usuarios Lectura 1-1,text,true,,297,123,1,1,http://atlas-backend:4000/,2,0,0
+1796614375632,7,GET Contratos Dashboard,200,OK,Usuarios Lectura 1-1,text,true,,382,391,1,1,http://atlas-backend:4000/contratos/dashboard,7,0,0
+1796614375640,5,GET Empresa Usuarios,200,OK,Usuarios Lectura 1-1,text,true,,563,388,1,1,http://atlas-backend:4000/empresa-usuarios,5,0,0
+1796614375648,4,GET Auditoria,200,OK,Usuarios Lectura 1-1,text,true,,267,381,1,1,http://atlas-backend:4000/auditoria,4,0,0
+1796614375654,4018,GET Clientes (latencia 4s),200,OK,Usuarios Lectura 1-1,text,true,,2151,380,1,1,http://atlas-backend:4000/clientes,4018,0,0
+1796614379675,1,GET Frontend Home,200,OK,Usuarios Lectura 1-1,text,true,,1238,119,1,1,http://atlas-frontend/,1,0,0
+1796614379677,3,GET API Health,200,OK,Usuarios Lectura 1-1,text,true,,297,123,1,1,http://atlas-backend:4000/,3,0,0
+1796614379682,9,GET Contratos Dashboard,200,OK,Usuarios Lectura 1-1,text,true,,382,391,1,1,http://atlas-backend:4000/contratos/dashboard,8,0,0
+1796614379691,4,GET Empresa Usuarios,200,OK,Usuarios Lectura 1-1,text,true,,563,388,1,1,http://atlas-backend:4000/empresa-usuarios,3,0,0
+1796614379695,2,GET Auditoria,200,OK,Usuarios Lectura 1-1,text,true,,267,381,1,1,http://atlas-backend:4000/auditoria,2,0,0
+1796614379697,4013,GET Clientes (latencia 4s),200,OK,Usuarios Lectura 1-1,text,true,,2151,380,1,1,http://atlas-backend:4000/clientes,4012,0,0

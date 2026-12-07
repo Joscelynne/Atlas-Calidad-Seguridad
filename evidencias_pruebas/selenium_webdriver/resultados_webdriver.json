@@ -1,0 +1,30 @@
+{
+  "timestamp": "2026-12-07T03:40:34.978064+00:00",
+  "base_url": "http://localhost:3350",
+  "total": 3,
+  "passed": 2,
+  "failed": 1,
+  "resultados": [
+    {
+      "id": "Flujo 1",
+      "nombre": "Login válido (admin), Dashboard (/home) y cierre de sesión",
+      "estado": "PASS",
+      "duracion_s": 8.92,
+      "detalle": "Login exitoso, métricas renderizadas y logout correcto."
+    },
+    {
+      "id": "Flujo 2",
+      "nombre": "Navegación por Clientes, Contratos, Auditoría y Usuarios (solo lectura)",
+      "estado": "PASS",
+      "duracion_s": 13.43,
+      "detalle": "Los 4 módulos renderizan encabezados y tablas sin errores."
+    },
+    {
+      "id": "Flujo 3",
+      "nombre": "Aislamiento de rol 'editor' y enlace 'Editar cuenta' (ERS RF-04)",
+      "estado": "FAIL",
+      "duracion_s": 8.54,
+      "detalle": "[step=wait /editar URL] AssertionError: Usuario 'editor' recibió rol 'administrador' y acceso al menú 'Usuarios'. | 'Editar cuenta' redirigió a 'http://localhost:3350/usuarios/1/editar' (ID 1 = admin) en lugar del usuario autenticado (ID 2). (url=http://localhost:3350/usuarios/1/editar)"
+    }
+  ]
+}

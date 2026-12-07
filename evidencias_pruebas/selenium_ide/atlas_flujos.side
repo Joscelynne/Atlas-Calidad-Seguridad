@@ -1,0 +1,221 @@
+{
+  "id": "atlas-selenium-ide-suite",
+  "version": "2.0",
+  "name": "Atlas - Flujos Funcionales (Solo Lectura)",
+  "url": "http://localhost:3350",
+  "tests": [
+    {
+      "id": "test-01-login-dashboard-logout",
+      "name": "Flujo 1 - Login, Dashboard y Cierre de Sesion",
+      "commands": [
+        {
+          "id": "cmd-1",
+          "comment": "Abrir pantalla de inicio de sesión",
+          "command": "open",
+          "target": "/login",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "cmd-2",
+          "comment": "Esperar campo usuario",
+          "command": "waitForElementVisible",
+          "target": "css=[data-testid='input-nombre-usuario']",
+          "targets": [],
+          "value": "10000"
+        },
+        {
+          "id": "cmd-3",
+          "comment": "Ingresar usuario admin",
+          "command": "type",
+          "target": "css=[data-testid='input-nombre-usuario']",
+          "targets": [],
+          "value": "admin"
+        },
+        {
+          "id": "cmd-4",
+          "comment": "Ingresar contraseña admin",
+          "command": "type",
+          "target": "css=[data-testid='input-password']",
+          "targets": [],
+          "value": "admin"
+        },
+        {
+          "id": "cmd-5",
+          "comment": "Enviar formulario login",
+          "command": "click",
+          "target": "css=[data-testid='button-login']",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "cmd-6",
+          "comment": "Esperar barra lateral tras login (contempla delay 4s en backend)",
+          "command": "waitForElementVisible",
+          "target": "css=[data-testid='link-nav-inicio']",
+          "targets": [],
+          "value": "15000"
+        },
+        {
+          "id": "cmd-7",
+          "comment": "Verificar texto de bienvenida en Home",
+          "command": "waitForElementVisible",
+          "target": "xpath=//h4[contains(., 'Bienvenido')]",
+          "targets": [],
+          "value": "15000"
+        },
+        {
+          "id": "cmd-8",
+          "comment": "Cerrar sesión",
+          "command": "click",
+          "target": "css=[data-testid='button-layout-logout']",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "cmd-9",
+          "comment": "Verificar retorno a pantalla de login",
+          "command": "waitForElementVisible",
+          "target": "css=[data-testid='button-login']",
+          "targets": [],
+          "value": "10000"
+        }
+      ]
+    },
+    {
+      "id": "test-02-navegacion-modulos-lectura",
+      "name": "Flujo 2 - Navegacion por Clientes, Contratos, Auditoria y Usuarios",
+      "commands": [
+        {
+          "id": "cmd-2-1",
+          "comment": "Abrir login",
+          "command": "open",
+          "target": "/login",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "cmd-2-2",
+          "comment": "Ingresar usuario admin",
+          "command": "type",
+          "target": "css=[data-testid='input-nombre-usuario']",
+          "targets": [],
+          "value": "admin"
+        },
+        {
+          "id": "cmd-2-3",
+          "comment": "Ingresar contraseña admin",
+          "command": "type",
+          "target": "css=[data-testid='input-password']",
+          "targets": [],
+          "value": "admin"
+        },
+        {
+          "id": "cmd-2-4",
+          "comment": "Iniciar sesión",
+          "command": "click",
+          "target": "css=[data-testid='button-login']",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "cmd-2-5",
+          "comment": "Esperar menú lateral",
+          "command": "waitForElementVisible",
+          "target": "css=[data-testid='link-nav-clientes']",
+          "targets": [],
+          "value": "15000"
+        },
+        {
+          "id": "cmd-2-6",
+          "comment": "Ir a módulo Clientes",
+          "command": "click",
+          "target": "css=[data-testid='link-nav-clientes']",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "cmd-2-7",
+          "comment": "Esperar encabezado Gestión de Clientes (contempla delay 4s)",
+          "command": "waitForElementVisible",
+          "target": "xpath=//h5[contains(., 'Gestión de Clientes')]",
+          "targets": [],
+          "value": "15000"
+        },
+        {
+          "id": "cmd-2-8",
+          "comment": "Ir a módulo Contratos",
+          "command": "click",
+          "target": "css=[data-testid='link-nav-contratos']",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "cmd-2-9",
+          "comment": "Esperar encabezado Gestión de Contratos (contempla delay 4s)",
+          "command": "waitForElementVisible",
+          "target": "xpath=//h5[contains(., 'Gestión de Contratos')]",
+          "targets": [],
+          "value": "15000"
+        },
+        {
+          "id": "cmd-2-10",
+          "comment": "Ir a módulo Auditoría",
+          "command": "click",
+          "target": "css=[data-testid='link-nav-auditoría']",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "cmd-2-11",
+          "comment": "Esperar encabezado Auditoría",
+          "command": "waitForElementVisible",
+          "target": "xpath=//h5[contains(., 'Auditoría')]",
+          "targets": [],
+          "value": "10000"
+        },
+        {
+          "id": "cmd-2-12",
+          "comment": "Ir a módulo Usuarios (visible para administrador)",
+          "command": "click",
+          "target": "css=[data-testid='link-nav-usuarios']",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "cmd-2-13",
+          "comment": "Esperar encabezado Gestión de Usuarios",
+          "command": "waitForElementVisible",
+          "target": "xpath=//h5[contains(., 'Gestión de Usuarios')]",
+          "targets": [],
+          "value": "10000"
+        },
+        {
+          "id": "cmd-2-14",
+          "comment": "Cerrar sesión al finalizar",
+          "command": "click",
+          "target": "css=[data-testid='button-layout-logout']",
+          "targets": [],
+          "value": ""
+        }
+      ]
+    }
+  ],
+  "suites": [
+    {
+      "id": "suite-atlas-funcional",
+      "name": "Suite Funcional Atlas",
+      "persistSession": false,
+      "parallel": false,
+      "timeout": 300,
+      "tests": [
+        "test-01-login-dashboard-logout",
+        "test-02-navegacion-modulos-lectura"
+      ]
+    }
+  ],
+  "urls": [
+    "http://localhost:3350"
+  ],
+  "plugins": []
+}
